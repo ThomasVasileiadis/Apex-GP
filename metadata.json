@@ -1,0 +1,6 @@
+{
+  "name": "Apex GP",
+  "description": "A 3D multiplayer racing game featuring realistic weight-transfer physics, Pacejka tire grip, dynamic circuits, and live WebSocket racing rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
